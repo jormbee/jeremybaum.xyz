@@ -1,4 +1,10 @@
 {
-  "album": null,
-  "updatedAt": "2026-12-14T15:44:49.012Z"
+  "album": {
+    "name": "No Bad Memories",
+    "artists": [
+      "The Avalanches"
+    ],
+    "url": "https://open.spotify.com/album/3De7Ues320SIjGCaz5b6fX"
+  },
+  "updatedAt": "2026-12-17T18:30:27.870Z"
 }
